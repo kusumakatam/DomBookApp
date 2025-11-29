@@ -1,0 +1,50 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+  background-image: url("https://tse3.mm.bing.net/th/id/OIP.FDrt7S3TVg4M499guMyTcAHaEK?pid=Api&P=0&h=180");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+} 
+
+button, select, input {
+  padding: 10px;
+  margin: 8px;
+  font-size: 16px;
+}
+
+.form-container {
+  margin-top: 20px;
+}
+
+.books-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.book-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
